@@ -49,4 +49,8 @@ Headless example:
 chrome --headless=new --dump-dom http://127.0.0.1:8099/tests/store.html
 ```
 
+## Credits
+
+Designed by Shailesh Dwivedi and built together with [Claude](https://claude.com/claude-code) (Anthropic's AI assistant) in Claude Code.
+
 © Shailesh Dwivedi. All rights reserved.
