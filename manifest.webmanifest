@@ -1,0 +1,11 @@
+{
+  "name": "Eighteen",
+  "short_name": "Eighteen",
+  "description": "All your tasks, the next 18 hours, an Eisenhower matrix and 3·6·9 goals.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4f0",
+  "theme_color": "#f6f4f0",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

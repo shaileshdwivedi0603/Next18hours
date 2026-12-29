@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Eighteen: plan your next 18 hours</title>
+<meta name="description" content="All your tasks in one list, the next eighteen hours planned each morning, an Eisenhower matrix and 3·6·9 goals. Your data stays on this device.">
+<meta name="theme-color" content="#f6f4f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131313" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="26" height="26">Eighteen</a>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" data-tab="tasks"><span class="tab-n">1</span>All tasks</button>
+    <button type="button" role="tab" data-tab="today"><span class="tab-n">2</span>Next 18 hours</button>
+    <button type="button" role="tab" data-tab="matrix"><span class="tab-n">3</span>Matrix</button>
+    <button type="button" role="tab" data-tab="goals"><span class="tab-n">4</span>3·6·9</button>
+  </nav>
+  <button type="button" class="gear" data-tab="settings" aria-label="Backup and settings" title="Backup and settings">⚙</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
